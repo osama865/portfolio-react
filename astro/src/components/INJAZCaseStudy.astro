@@ -1,34 +1,29 @@
 ---
 ---
 <section class="case-study">
-  <p class="eyebrow">FEATURED CASE STUDY / PRODUCT OWNERSHIP & DELIVERY</p>
-  <h2>Turning organisational operations into a product with explicit rules.</h2>
-  <p>INJAZ (إنجاز) is an organisational management platform intended to help an organisation manage people, responsibilities and recurring operational work through one coherent system. Its product direction is shaped by a practical question: can normal administration be carried out reliably by the organisation itself, without routine developer intervention?</p>
-  <div class="case-meta"><span>Product in development</span><span>Private source repository</span><span>Evidence reviewed 14 Nov 2026</span></div>
-  <h3>Public product website — designed and developed by me</h3>
-  <p>Separate from the INJAZ management application, I designed and developed its public product website. It introduces the product, explains its organisational context and capabilities, and gives prospective organisations a place to understand what INJAZ is. The website is my web-development work; it is not the operational platform itself.</p>
-  <p><a class="read-link" href="https://injaz-web.pages.dev/" target="_blank" rel="noreferrer">Visit the public INJAZ website ↗</a></p>
-  <h3>Product context</h3>
-  <p>The approved V1 scope covers employee identity and lifecycle, departments and roles, daily reports, financial claims, missions, quarterly reporting, announcements, configuration, data portability, PWA behaviour and recovery. The intended users and permissions are defined by the product specifications rather than inferred from interface labels. For example, the approved identity specification separates Admin authority from an HoD's organisational function.</p>
-  <h3>Product ownership is part of the engineering</h3>
-  <p>The work is organised around controlled requirements, stable scenario IDs, explicit decisions and workstream gates. The Product Owner defines the problem, scope and acceptance expectations; implementation and technical proposals are evaluated against those decisions. A passed security workstream is not treated as acceptance of the whole product. Unresolved issues remain visible and assigned to their owning workstream.</p>
-  <h3>Architecture at a glance</h3>
-  <p>The following is a source-informed system-boundary illustration, not a screenshot or a claim that every V1 capability is complete.</p>
-  <div class="diagram" role="img" aria-label="INJAZ architecture: organisational users interact with the browser application; authenticated requests cross Supabase Auth and trusted Edge Function or RPC boundaries; PostgreSQL stores records and RLS enforces data access; CI and review evidence verify selected paths.">
-    <div class="diagram-node"><b>People & roles</b><small>Admin · HoD · Employee</small></div><div class="diagram-arrow">↓</div>
-    <div class="diagram-node"><b>Web application</b><small>Role-aware operational interfaces</small></div><div class="diagram-arrow">↓</div>
-    <div class="diagram-split"><div class="diagram-node"><b>Supabase Auth</b><small>Identity & sessions</small></div><div class="diagram-node"><b>Trusted server boundary</b><small>Edge Functions · RPCs</small></div></div><div class="diagram-arrow">↓</div>
-    <div class="diagram-node"><b>PostgreSQL</b><small>Schema · migrations · RLS policies · audit trail</small></div>
-    <div class="diagram-note">Cross-cutting: disposable CI, pgTAP, Playwright, deployment checks and independent evidence review.</div>
-  </div>
-  <h3>Operational workflow, not just modules</h3>
-  <div class="workflow" role="img" aria-label="Product delivery workflow from approved specification to implementation, isolated verification, independent review, acceptance or documented carry-forward.">
-    <div>Approved requirements</div><i>→</i><div>Implementation</div><i>→</i><div>Isolated tests & evidence</div><i>→</i><div>Independent review</div><i>→</i><div>Accept or carry forward</div>
-  </div>
-  <p>That final step matters: a failing regression, an incomplete provider check or an unresolved specification conflict is recorded and routed to the right workstream instead of being hidden behind a general progress percentage.</p>
-  <div class="contribution" aria-labelledby="injaz-contribution">
-    <h3 id="injaz-contribution">My contribution</h3>
-    <p>I lead INJAZ as its Product Owner. I set the product direction and V1 boundaries, shape and approve requirements, turn them into workflows and release gates, prioritise work across workstreams, and review implementation evidence before recording acceptance decisions. The approved identity and lifecycle specification names me as its author and Product Owner. Development agents have contributed implementation; I do not present all application code, database changes or technical proposals as my own.</p>
-  </div>
-  <div class="case-links"><a class="read-link" href="https://github.com/osama865/IAH" target="_blank" rel="noreferrer">Private source repository (access restricted) ↗</a><a class="read-link" href="/contact/">Discuss the project ↗</a></div>
+  <p class="eyebrow">CASE STUDY / PRODUCT OWNERSHIP</p>
+  <h2>Making everyday organisational work easier to manage.</h2>
+  <p>INJAZ (إنجاز) is a management platform being built to help organisations bring their people, responsibilities and day-to-day work into one place. The aim is straightforward: give teams a clear way to manage routine work, understand who is responsible, and keep important decisions visible.</p>
+  <div class="case-meta"><span>Product in development</span><span>Built for individual organisations</span></div>
+
+  <h3>What INJAZ brings together</h3>
+  <p>Instead of relying on scattered files, messages and manual follow-ups, INJAZ brings core administrative work into connected workflows:</p>
+  <ul>
+    <li><b>People and departments:</b> employee records, roles and organisational structure.</li>
+    <li><b>Daily operations:</b> announcements, daily reports and follow-up on assigned work.</li>
+    <li><b>Requests and decisions:</b> financial claims, reviews and approval steps.</li>
+    <li><b>Management visibility:</b> performance information, quarterly reviews and administrative oversight.</li>
+  </ul>
+  <p>The platform is designed around the way an organisation works. Access and actions depend on each person's role, so employees, department heads and administrators see the responsibilities relevant to them.</p>
+
+  <h3>My role</h3>
+  <p>I am the Product Owner of INJAZ. I define the product direction, decide what belongs in the release, turn organisational needs into clear requirements, and review completed work against those requirements. I also coordinate priorities across the product and make acceptance decisions based on the available checks and evidence.</p>
+  <p>Development agents have contributed to implementing the application. My role is product ownership; I do not claim to have written every part of the application or made every technical decision.</p>
+
+  <h3>The public website</h3>
+  <p>Alongside my product role, I independently designed and developed the public INJAZ website. It introduces the product and explains its purpose to organisations exploring it. This website is my web-development work; it is separate from the INJAZ management application.</p>
+  <p><a class="read-link" href="https://injaz-web.pages.dev/" target="_blank" rel="noreferrer">Visit the INJAZ website ↗</a></p>
+
+  <div class="evidence"><b>Current status</b><p>INJAZ is still in development. This case study describes the product and my role in shaping it; it is not a claim that the full product or its first release is complete.</p></div>
+  <div class="case-links"><a class="read-link" href="/contact/">Discuss the project ↗</a></div>
 </section>
