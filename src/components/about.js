@@ -8,7 +8,7 @@ function About() {
           <div className="about-me">
             <h2 className="TextToCenter">About Me</h2>
             <h5 className="upper-case">
-              Developer, content Creator, Dreamer and Ever so ofetn a Human.
+              Developer, content Creator, Dreamer and ever so often, a person.
             </h5>
             <p>
               I am a Full-Stack developer with +3 years of experience building
