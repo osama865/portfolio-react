@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 
 const routes = [
-  { path: "/", title: "Osama Ibrahim — A developer, a dreamer, and ever so often, a human." },
+  { path: "/", title: "Osama Ibrahim — A developer, a dreamer, and ever so often, a person." },
   { path: "/writing/", title: "Writing — Osama Ibrahim" },
   { path: "/writing/choose-node-framework/", title: "How To Choose The Right Framework For Your Next Node.js App. — Writing by Osama Ibrahim" },
   { path: "/writing/node-caching-redis/", title: "Advanced Node.js Topics: Caching. — Writing by Osama Ibrahim" },
