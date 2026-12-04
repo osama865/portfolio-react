@@ -79,3 +79,14 @@ for (const route of routes) {
     expect(overflow, `Horizontal overflow on ${route.path}`).toBe(false);
   });
 }
+
+
+test("English and Arabic homepages use the revised personal tagline", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.locator(".hero-quote")).toContainText("and ever so often, a person.");
+  await expect(page).toHaveTitle("Osama Ibrahim — A developer, a dreamer, and ever so often, a person.");
+
+  await page.goto("/ar/");
+  await expect(page.locator(".hero-quote")).toContainText("ومن حين لآخر، شخص.");
+  await expect(page).toHaveTitle("أسامة إبراهيم — مطوّر، حالم، ومن حين لآخر، شخص.");
+});
